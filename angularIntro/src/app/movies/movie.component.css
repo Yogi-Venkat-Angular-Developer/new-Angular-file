@@ -1,0 +1,22 @@
+.card{
+  width: 201px;
+  height: 250px;
+  border-radius: 23px;
+  background-color: rgb(231, 240, 135);
+  text-align: center;
+  padding: 9px;
+  margin: 10px;
+}
+
+img{
+  height: 200px;
+  width: 200px;
+  border-radius: 23px;
+  box-shadow: 5px 6px 9px black;
+}
+
+h3{
+  font-size: 23px;
+  font-weight: 800;
+  font-style: italic;
+}

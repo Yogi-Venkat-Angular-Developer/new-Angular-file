@@ -1,0 +1,11 @@
+h1{
+  text-align: center;
+  text-decoration: double underline;
+  font-size: 50px;
+}
+
+.app{
+  display: flex;
+  overflow: auto;
+  
+}
